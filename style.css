@@ -1,0 +1,276 @@
+/* ==== GLOBAL ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🖤 Warna dasar lembut & adem */
+body {
+  background-color: #121212; /* hitam lembut */
+  color: #eaeaea; /* abu terang */
+  line-height: 1.7;
+}
+
+/* ==== NAVBAR ==== */
+header {
+  background-color: #1c1c1c; /* abu gelap */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 1.8rem;
+}
+
+.nav-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #9ca3af; /* abu muda */
+}
+
+/* ==== HERO ==== */
+.hero {
+  background: linear-gradient(180deg, #121212 0%, #1b1b1b 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  max-width: 1000px;
+}
+
+.hero-image img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+  /* 📝 Ganti nama foto di sini: src="foto-saya.jpg" */
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.hero-text h1 span {
+  color: #9ca3af; /* abu keperakan */
+}
+
+.hero-text p {
+  margin-bottom: 1.5rem;
+  color: #cccccc;
+}
+
+.btn {
+  background-color: #2d2d2d;
+  color: #ffffff;
+  padding: 0.8rem 1.8rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  border: 1px solid #3f3f3f;
+}
+
+.btn:hover {
+  background-color: #3f3f3f;
+  transform: translateY(-3px);
+}
+
+/* ==== ABOUT ==== */
+.about {
+  max-width: 900px;
+  margin: 5rem auto;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.about p {
+  margin-bottom: 2rem;
+  color: #b5b5b5;
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skills li {
+  background: #2a2a2a;
+  color: #eaeaea;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+}
+
+/* ==== PROJECTS ==== */
+.projects {
+  max-width: 1000px;
+  margin: 5rem auto;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.projects h2 {
+  color: #ffffff;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #f1f1f1;
+}
+
+.project-card p {
+  padding: 0 1rem 1rem;
+  color: #aaaaaa;
+}
+
+/* ==== CONTACT ==== */
+.contact {
+  max-width: 800px;
+  margin: 5rem auto;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.contact h2 {
+  color: #ffffff;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.contact-btn {
+  text-decoration: none;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 25px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.whatsapp {
+  background-color: #25d366; /* 📝 ini tombol ke WhatsApp */
+}
+
+.email {
+  background-color: #444; /* 📝 tombol email */
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background: #0d0d0d;
+  color: #888;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .hero-container {
+    flex-direction: column;
+  }
+
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+}
